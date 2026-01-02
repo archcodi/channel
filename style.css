@@ -8,6 +8,10 @@ h1 {
   text-align: center;
 }
 
+h3 {
+  color: dodgerblue;
+}
+
 section {
   width: 80%;
   border: 1px solid grey;
@@ -21,7 +25,7 @@ footer {
   border: 1px solid grey;
   margin: auto;
   padding: 20px;
-  text-align: center
+  text-align: center;
 }
 
 .yt {
