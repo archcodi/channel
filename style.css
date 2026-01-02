@@ -1,0 +1,29 @@
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f4f4f4;
+}
+
+h1 {
+  text-align: center;
+}
+
+section {
+  width: 80%;
+  border: 1px solid grey;
+  margin: auto;
+  padding: 20px;
+  text-align: center;
+}
+
+footer {
+  width: 80%;
+  border: 1px solid grey;
+  margin: auto;
+  padding: 20px;
+  text-align: center
+}
+
+.yt {
+  color: red;
+}
