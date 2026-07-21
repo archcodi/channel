@@ -1,35 +1,32 @@
-
-/* sync repo */
-
 body {
-  font-family: Arial, Helvetica, sans-serif;
-  background-color: #f4f4f4;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f4f4;
 }
 
 h1 {
-  text-align: center;
+    text-align: center;
 }
 
 h3 {
-  color: dodgerblue;
+    color: dodgerblue;
 }
 
 section {
-  width: 80%;
-  border: 1px solid grey;
-  margin: auto;
-  padding: 20px;
-  text-align: center;
+    width: 80%;
+    border: 1px solid grey;
+    margin: auto;
+    padding: 20px;
+    text-align: center;
 }
 
 footer {
-  width: 80%;
-  border: 1px solid grey;
-  margin: auto;
-  padding: 20px;
-  text-align: center;
+    width: 80%;
+    border: 1px solid grey;
+    margin: auto;
+    padding: 20px;
+    text-align: center;
 }
 
 .yt {
-  color: red;
+    color: red;
 }
